@@ -8,16 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/tamaralizschwabribeiro/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHRleHQgeD0iMiIgeT0iMjAiIGZpbGw9IndoaXRlIiBmb250LXNpemU9IjI0IiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1mYW1pbHk9IkFyaWFsIj5pbjwvdGV4dD48L3N2Zz4=" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:schwabdev21@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <img src="https://img.shields.io/badge/%F0%9F%93%8D%20Ontario%2C%20Canada-555555?style=flat" alt="Location"/>
+  <a href="https://www.linkedin.com/in/tamaralizschwabribeiro/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHRleHQgeD0iMiIgeT0iMjAiIGZpbGw9IndoaXRlIiBmb250LXNpemU9IjI0IiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1mYW1pbHk9IkFyaWFsIj5pbjwvdGV4dD48L3N2Zz4=" alt="LinkedIn"/></a>&nbsp;<a href="mailto:schwabdev21@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>&nbsp;<img src="https://img.shields.io/badge/%F0%9F%93%8D%20Ontario%2C%20Canada-555555?style=flat" alt="Location"/>
 </p>
-
----
 
 ## About Me
 
