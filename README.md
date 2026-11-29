@@ -1,137 +1,184 @@
-<h1 align="center">Hi there! I'm Tamara <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32px"></h1>
+
+<h1 align="center">Hi, I'm Tamara <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32px"></h1>
 
 <p align="center">
-  <a href="https://github.com/TamaraRibeiro/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=From+Brazil;BSc.+in+Computer+Science;Game+Developer;Frontend+Developer;AI%20|%20Quantum+Computing%20Enthusiast;Always+willing+to+learn;Welcome!&center=true&width=500&height=50"></a>
+  <a href="https://github.com/DenverCoder1/readme-typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&height=45&lines=Computer+Scientist;Data+Engineer;Software+Developer;Master%27s+Student+in+Data+Analytics;AI+%26+Quantum+Computing+Enthusiast" alt="Professional Roles"/>
+  </a>
 </p>
 
-<!-- ABOUT -->
-
-<h3><img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="22px"> About me</h3>
-<img align="right" width=300px alt="Little coder bear" src="https://c.tenor.com/GN73MKBawZYAAAAi/busy-cute.gif" />
-
-<div tabindex="1"> 
-🎓 I undergraduated in BSc. in Computer Science at UTFPR - Ponta Grossa. </br>
-🎓 I'm pursuing a Master in Data Analytics at UNF Canada. </br>
-👩🏻‍💻 Python, Javascript, TypeScript, C, C++ and C# are the programming languages I have most experience with. </br>
-💡 I am always learning and building new, productive, innovative and creative things. </br>
-🧐 I am interested in Data Science, Web Development, Game Development, AI and Quantum Computing.
-</div> </br>
-
-<p><img align="top" src="https://media.giphy.com/media/tDDIeB24eaOr3xhbia/giphy.gif" width="20px"> <b> I’m currently studying and improving:</b></br>
-  &emsp; ☆ Python and its libraries for Data Science</br>
-  &emsp; ☆ React.js </br>
-  &emsp; ☆ Next.js </br>
-  &emsp; ☆ Node.js </br> 
-</p>
-
-<p><img align="top" src="https://media.giphy.com/media/ZaQxwH5PiW8Hmspagh/giphy.gif" width="20px"> <b> I’m currently working on:</b></br>
-  &emsp; ☆ LizUp platform to teach English language for tech people</br>
-</p>
-
-<p><img align="center" src="https://media.giphy.com/media/23D8NR89IoZUC9jgsO/giphy.gif" width="20px"> <b> I am open to freelance projects.</b></p>
-
-<p><img align="center" src="https://media.giphy.com/media/WCS0Vbr4odJ615HPMe/giphy.gif" width="20px"> <b> Reach out to me: </b><a target="blank" href="mailto:schwabdev21@gmail.com">e-mail</a>, <a target="blank"href="https://www.linkedin.com/in/tamaralizschwabribeiro/">LinkedIn</a> or <a target="blank" href="https://wa.me/14372176321">WhatsApp</a> </p>
-
-<p><img align="center" src="https://media.giphy.com/media/2HYe5dPd4Irq2DedRB/giphy.gif" width="20px"> <b>Fun facts:</b></br>
-  &emsp; ☆ Dogs and cats lover <img align="top" src="https://media.giphy.com/media/Bsv6PdWR73Qd4vbuMh/giphy.gif" width="25px"> </br>
-  &emsp; ☆ Love to sing and play <img align="center" src="https://media.giphy.com/media/gYjWZ7c1aVRVxIpo4Z/giphy.gif" width="25px"> </br>
-  &emsp; ☆ Do painting <img align="top" src="https://media.giphy.com/media/Kao4Tc3EEfqrf8PoN7/giphy.gif" width="25px"> </br>
-  &emsp; ☆ Watch movies and series <img align="top" src="https://media.giphy.com/media/emM9YOrCcG5KQhqQup/giphy.gif" width="25px"> </br>
-  &emsp; ☆ I am an English Teacher <img align="top" src="https://media.giphy.com/media/ysyMmtuCA0AK9diW0I/giphy.gif" width="20px"> 
+<p align="center">
+  <a href="https://www.linkedin.com/in/tamaralizschwabribeiro/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHRleHQgeD0iMiIgeT0iMjAiIGZpbGw9IndoaXRlIiBmb250LXNpemU9IjI0IiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1mYW1pbHk9IkFyaWFsIj5pbjwvdGV4dD48L3N2Zz4=" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:schwabdev21@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <img src="https://img.shields.io/badge/%F0%9F%93%8D%20Ontario%2C%20Canada-555555?style=flat" alt="Location"/>
 </p>
 
 ---
 
-<!-- GITHUB REPOS -->
+## About Me
 
-<!--
-<h3>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://media.giphy.com/media/CwTvSiWflgCGKgz5eb/giphy.gif" width="25px">
-    <source media="(prefers-color-scheme: light)" srcset="https://media.giphy.com/media/KzJkzjggfGN5Py6nkT/giphy.gif" width="25px">
-     <img align="top" alt="GitHub" src="https://media.giphy.com/media/CwTvSiWflgCGKgz5eb/giphy.gif" width="22px">
-  </picture>
-  My Github Repository
-</h3>
+Computer Scientist and Data Engineer with a multidisciplinary background in software development, data analytics, artificial intelligence, and education.
+
+My experience includes designing and maintaining ETL pipelines, automating workflows, processing time-series data, and developing full-stack applications. I currently work in Data Engineering, combining technical responsibilities with customer-facing leadership, delivery management, and team mentoring.
+
+Currently pursuing a Master's degree in Data Analytics at the University of Niagara Falls Canada and hold a postgraduate degree in Software Architecture and Artificial Intelligence.
+
+My interests include data engineering, software development, applied AI, and quantum computing. Alongside my technology career, I have approximately 15 years of experience as an English educator, which has shaped communication, collaboration, and technical mentoring.
+
+---
+
+## Areas of Expertise
+
+**Data Engineering** | **Data Analytics** | **Software Development** | **Software Architecture** | **Artificial Intelligence** | **Quantum Computing** | **Technical Leadership** | **Education**
+
+---
+
+## Tech Stack
+
+### Programming Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+
+### Data Engineering & Analytics
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+![IBM SPSS](https://img.shields.io/badge/IBM%20SPSS-054ADA?style=flat&logo=ibm&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat)
+
+### Software Development
+
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
+
+### Databases & Infrastructure
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![AWS S3](https://img.shields.io/badge/AWS%20S3-232F3E?style=flat)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+### Artificial Intelligence & Quantum Computing
+
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat&logo=googlegemini&logoColor=white)
+![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=flat&logo=qiskit&logoColor=white)
+
+<details>
+<summary><strong>Additional Technologies</strong></summary>
+
+<br/>
+
+![Beautiful Soup](https://img.shields.io/badge/Beautiful%20Soup-3776AB?style=flat)
+![OpenPyXL](https://img.shields.io/badge/OpenPyXL-217346?style=flat)
+![PDFPlumber](https://img.shields.io/badge/PDFPlumber-B31B1B?style=flat)
+![Jinja](https://img.shields.io/badge/Jinja-B41717?style=flat&logo=jinja&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-009688?style=flat)
+![SFTP / SSH](https://img.shields.io/badge/SFTP%20%2F%20SSH-333333?style=flat)
+![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat&logo=fastify&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![Chakra UI](https://img.shields.io/badge/Chakra%20UI-319795?style=flat&logo=chakraui&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+![Neon](https://img.shields.io/badge/Neon-00E599?style=flat&logo=neon&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat)
+![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat&logo=blender&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat&logo=sass&logoColor=white)
+![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat)
+![Zapier](https://img.shields.io/badge/Zapier-FF4A00?style=flat&logo=zapier&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
+
+</details>
+
+---
+
+## Featured Projects
+
+| Project | Domain |
+| :--- | :--- |
+| [**LizUp**](https://lizup.app) | Educational Technology & Full-stack Development |
+| **Education and Employment Outcomes in Canada** | Data Analytics & Statistical Research |
+| [Qubit Sphere](https://github.com/TamaraRibeiro/qubit-sphere) | Quantum Computing |
+| [Semantic Segmentation Tool](https://github.com/TamaraRibeiro/frontend-semantic-segmentation-tool) | Artificial Intelligence & Software Development |
+| [Exploratory Data Analysis](https://github.com/TamaraRibeiro/eda) | Data Analytics & Visualization |
+
+[Explore all repositories](https://github.com/TamaraRibeiro?tab=repositories)
+
+---
+
+## Education & Research
+
+- **Master of Data Analytics — Operations Analytics**  
+  University of Niagara Falls Canada (UNF) — *In progress*
+
+- **Postgraduate Studies in Software Architecture & Solutions with Artificial Intelligence**  
+  XP Educação (XPE), Brazil
+
+- **Bachelor of Science in Computer Science**  
+  Federal University of Technology — Paraná (UTFPR), Brazil
+
+**Undergraduate Research & Publication:**  
+*PegAgente: Modelagem de Agentes por Aprendizado de Reforço em Jogos Educacionais* — Reinforcement learning applied to agent modelling in educational games.
+
+**Additional Academic Activities:**  
+Qiskit Global Summer School (2024) | Qiskit Fall Fest (2024)
+
+---
+
+## GitHub Activity
 
 <div align="center">
-  <p>
-    <a href="https://github.com/TamaraRibeiro/qubit-sphere">
-      <img src="" alt="GitHub Stats" />
-    </a>
-    <a href="https://github.com/TamaraRibeiro/UnityCG">
-      <img src="" alt="GitHub Stats" />
-    </a>
-    <a href="https://github.com/TamaraRibeiro/nlw-spacetime">
-      <img src="" alt="GitHub Stats" />
-    </a>
-  </p>
-</div>
----
--->
-
-<!-- CONNECT -->
-
-<h3><img align="top" src="https://media.giphy.com/media/AEMgXCqNwfxvbNWVCt/giphy.gif" width="25px"> Connect with me:</h3>
-<div  align="center">
-  <a href="https://linkedin.com/in/tamaralizschwabribeiro" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234979284-68c11d7f-1acc-4f0c-ac78-044e1037d7b0.png" alt="linkedin" width="30px" /></a>
-  <a href="mailto:schwabdev21@gmail.com"><img align="center" src="https://seeklogo.com/images/G/gmail-new-2020-logo-32DBE11BB4-seeklogo.com.png" alt="gmail" height="28" width="30px" /></a>
-  <a href="http://discordapp.com/users/tamararibs" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234982627-019fd336-6248-453c-9b05-97c13fd1d207.png" alt="discord" height="28" width="30px" /></a>
-<!--  <a href="https://www.instagram.com/taahribeeiro/" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234981169-2dd1e58f-4b7e-468c-8213-034ba62156c3.png" alt="instagram" width="30px" /></a> -->
- <a href="https://instagram.com/taahribeeiro" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="taahribeeiro" height="28" width="30px" /></a>
-  <a href="https://wa.me/14372176321" target="blank"><img align="center" src="https://seeklogo.com/images/W/whatsapp-icon-logo-BDC0A8063B-seeklogo.com.png" alt="whatsapp" width="30px" /></a>
-  <a href="mailto:tamara.fl@hotmail.com"><img align="center" src="https://seeklogo.com/images/M/microsoft-outlook-logo-188AB32C94-seeklogo.com.png" alt="outlook" height="28" width="30px" /></a>
+  <img align="center"
+       src="https://github-readme-stats.vercel.app/api?username=tamararibeiro&show_icons=true&locale=en&title_color=7A7ADB&icon_color=2234AE&text_color=D3D3D3&bg_color=0,000000,130F40"
+       alt="Tamara's GitHub Statistics"
+       width="435px" />
+  &emsp;&emsp;
+  <img align="center"
+       src="https://github-readme-stats.vercel.app/api/top-langs?username=tamararibeiro&show_icons=true&locale=en&layout=compact&line_height=20&title_color=7A7ADB&icon_color=2234AE&text_color=D3D3D3&bg_color=0,000000,130F40"
+       alt="Tamara's Most Used Languages"
+       width="335px" />
 </div>
 
 ---
 
-<!-- PROGRAMMING LANGUAGES -->
+## Let's Connect
 
-<h3><img align="top" src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25px"> Languages and Tools:</h3>
+I am open to professional opportunities, technical collaboration, research partnerships, and freelance projects.
 
-<div align="center"> 
-  <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="25px" height="40"/></a> 
-<!--   <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="25px" height="40"/></a>  -->
-  <a align="center" href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="20px" height="35"/></a> 
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="25px" height="35"/></a> 
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="25px" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="25px" height="40"/></a> 
-  <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="25px" height="40"/></a> 
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="25px" height="45"/></a> 
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="25px" height="40"/></a> 
-<!--   <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="25px" height="40"/></a>  -->
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="23px" height="40"/></a> 
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="25px" height="40"/></a> 
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="25px" height="42"/></a> 
-<!--   <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="25px" height="30px"/></a>  -->
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="25px" height="40"/></a>
-  <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="25px" height="35px"/></a> 
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="25px" height="40"/></a> 
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="25px" height="40"/></a> 
-  <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="25px" height="40"/></a> 
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="25px" height="40"/></a> 
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="25px" height="40"/></a> 
-  <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="25px" height="40"/></a> 
-  <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="25px" height="40"/></a> 
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="25px" height="40"/></a> 
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="25px" height="40"/></a> 
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="25px" height="40"/></a> 
-  <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="25px" height="40"/></a> 
-  <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="25px" height="40"/></a> 
-  <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="25px" height="40"/></a> 
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="25px" height="37px"/></a> 
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="25px" height="40"/></a> 
-  <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="28px" height="30px"/></a> 
-  <a href="https://zapier.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/zapier/zapier-icon.svg" alt="zapier" width="25px" height="30px"/></a>
-</div>
-
---- 
-
-<!-- GITHUB STATS -->
-
-<h3> <picture> <img align="center" src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Statistics.gif?raw=true" width = 20px>  </picture>My Github Stats </h3>
-<div  align="center">
-    <img align="center" src="https://github-readme-stats.vercel.app/api?username=tamararibeiro&show_icons=true&locale=en&title_color=7A7ADB&icon_color=2234AE&text_color=D3D3D3&bg_color=0,000000,130F40" alt="tamararibeiro"  width="435px" />
-<!-- All commits:   <img src="https://github-readme-stats.vercel.app/api?username=TamaraRibeiro&include_all_commits=true&count_private=true&show_icons=true&title_color=7A7ADB&icon_color=2234AE&text_color=D3D3D3&bg_color=0,000000,130F40" width="435px"/> -->
-   &emsp;&emsp;<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=tamararibeiro&show_icons=true&locale=en&layout=compact&line_height=20&title_color=7A7ADB&icon_color=2234AE&text_color=D3D3D3&bg_color=0,000000,130F40" width="335px" alt="tamararibeiro" /> 
-</div>
-
+<p align="center">
+  <a href="https://www.linkedin.com/in/tamaralizschwabribeiro/">
+    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:schwabdev21@gmail.com">
+    <img src="https://img.shields.io/badge/Contact%20Me-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
