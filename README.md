@@ -21,9 +21,7 @@ Currently pursuing a Master's degree in Data Analytics at the University of Niag
 
 My interests include data engineering, software development, applied AI, and quantum computing. Alongside my technology career, I have approximately 15 years of experience as an English educator, which has shaped communication, collaboration, and technical mentoring.
 
----
-
-## Areas of Expertise
+### Areas of Expertise
 
 **Data Engineering** | **Data Analytics** | **Software Development** | **Software Architecture** | **Artificial Intelligence** | **Quantum Computing** | **Technical Leadership** | **Education**
 
@@ -47,6 +45,8 @@ My interests include data engineering, software development, applied AI, and qua
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-009688?style=flat)
+![SFTP / SSH](https://img.shields.io/badge/SFTP%20%2F%20SSH-333333?style=flat)
 
 ### Software Development
 
@@ -57,7 +57,7 @@ My interests include data engineering, software development, applied AI, and qua
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
 
-### Databases & Infrastructure
+### Databases, Infrastructure & Tools
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
@@ -67,7 +67,6 @@ My interests include data engineering, software development, applied AI, and qua
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 ### Artificial Intelligence & Quantum Computing
-
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMi4yODIgOS44MjFhNiA2IDAgMCAwLS41MTYtNC45MWE2LjA1IDYuMDUgMCAwIDAtNi41MS0yLjlBNi4wNjUgNi4wNjUgMCAwIDAgNC45ODEgNC4xOGE2IDYgMCAwIDAtMy45OTggMi45YTYuMDUgNi4wNSAwIDAgMCAuNzQzIDcuMDk3YTUuOTggNS45OCAwIDAgMCAuNTEgNC45MTFhNi4wNSA2LjA1IDAgMCAwIDYuNTE1IDIuOUE2IDYgMCAwIDAgMTMuMjYgMjRhNi4wNiA2LjA2IDAgMCAwIDUuNzcyLTQuMjA2YTYgNiAwIDAgMCAzLjk5Ny0yLjlhNi4wNiA2LjA2IDAgMCAwLS43NDctNy4wNzNNMTMuMjYgMjIuNDNhNC40OCA0LjQ4IDAgMCAxLTIuODc2LTEuMDRsLjE0MS0uMDgxbDQuNzc5LTIuNzU4YS44LjggMCAwIDAgLjM5Mi0uNjgxdi02LjczN2wyLjAyIDEuMTY4YS4wNy4wNyAwIDAgMSAuMDM4LjA1MnY1LjU4M2E0LjUwNCA0LjUwNCAwIDAgMS00LjQ5NCA0LjQ5NE0zLjYgMTguMzA0YTQuNDcgNC40NyAwIDAgMS0uNTM1LTMuMDE0bC4xNDIuMDg1bDQuNzgzIDIuNzU5YS43Ny43NyAwIDAgMCAuNzggMGw1Ljg0My0zLjM2OXYyLjMzMmEuMDguMDggMCAwIDEtLjAzMy4wNjJMOS43NCAxOS45NWE0LjUgNC41IDAgMCAxLTYuMTQtMS42NDZNMi4zNCA3Ljg5NmE0LjUgNC41IDAgMCAxIDIuMzY2LTEuOTczVjExLjZhLjc3Ljc3IDAgMCAwIC4zODguNjc3bDUuODE1IDMuMzU0bC0yLjAyIDEuMTY4YS4wOC4wOCAwIDAgMS0uMDcxIDBsLTQuODMtMi43ODZBNC41MDQgNC41MDQgMCAwIDEgMi4zNCA3Ljg3MnptMTYuNTk3IDMuODU1bC01LjgzMy0zLjM4N0wxNS4xMTkgNy4yYS4wOC4wOCAwIDAgMSAuMDcxIDBsNC44MyAyLjc5MWE0LjQ5NCA0LjQ5NCAwIDAgMS0uNjc2IDguMTA1di01LjY3OGEuNzkuNzkgMCAwIDAtLjQwNy0uNjY3bTIuMDEtMy4wMjNsLS4xNDEtLjA4NWwtNC43NzQtMi43ODJhLjc4Ljc4IDAgMCAwLS43ODUgMEw5LjQwOSA5LjIzVjYuODk3YS4wNy4wNyAwIDAgMSAuMDI4LS4wNjFsNC44My0yLjc4N2E0LjUgNC41IDAgMCAxIDYuNjggNC42NnptLTEyLjY0IDQuMTM1bC0yLjAyLTEuMTY0YS4wOC4wOCAwIDAgMS0uMDM4LS4wNTdWNi4wNzVhNC41IDQuNSAwIDAgMSA3LjM3NS0zLjQ1M2wtLjE0Mi4wOEw4LjcwNCA1LjQ2YS44LjggMCAwIDAtLjM5My42ODF6bTEuMDk3LTIuMzY1bDIuNjAyLTEuNWwyLjYwNyAxLjV2Mi45OTlsLTIuNTk3IDEuNWwtMi42MDctMS41WiIvPjwvc3ZnPg%3D%3D)
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat&logo=googlegemini&logoColor=white)
@@ -82,8 +81,6 @@ My interests include data engineering, software development, applied AI, and qua
 ![OpenPyXL](https://img.shields.io/badge/OpenPyXL-217346?style=flat)
 ![PDFPlumber](https://img.shields.io/badge/PDFPlumber-B31B1B?style=flat)
 ![Jinja](https://img.shields.io/badge/Jinja-B41717?style=flat&logo=jinja&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-009688?style=flat)
-![SFTP / SSH](https://img.shields.io/badge/SFTP%20%2F%20SSH-333333?style=flat)
 ![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat&logo=fastify&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
@@ -116,15 +113,15 @@ My interests include data engineering, software development, applied AI, and qua
 
 ## Featured Projects
 
-| Project | Domain |
+| Project | Description |
 | :--- | :--- |
-| [**LizUp**](https://lizup.app) | Educational Technology & Full-stack Development |
-| **Education and Employment Outcomes in Canada** | Data Analytics & Statistical Research |
-| [Qubit Sphere](https://github.com/TamaraRibeiro/qubit-sphere) | Quantum Computing |
-| [Semantic Segmentation Tool](https://github.com/TamaraRibeiro/frontend-semantic-segmentation-tool) | Artificial Intelligence & Software Development |
-| [Exploratory Data Analysis](https://github.com/TamaraRibeiro/eda) | Data Analytics & Visualization |
+| [**LizUp**](https://lizup.app) | AI-powered language learning platform for technology professionals |
+| **Education and Employment Outcomes in Canada** | Statistical analysis of education and unemployment using Statistics Canada data |
+| [Qubit Sphere](https://github.com/TamaraRibeiro/qubit-sphere) | Quantum computing and qubit visualization |
+| [Exploratory Data Analysis](https://github.com/TamaraRibeiro/eda) | Exploratory data analysis and visualization |
 
 [Explore all repositories](https://github.com/TamaraRibeiro?tab=repositories)
+
 
 ---
 
@@ -168,5 +165,5 @@ Qiskit Global Summer School (2024) | Qiskit Fall Fest (2024)
 I am open to professional opportunities, technical collaboration, research partnerships, and freelance projects.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/tamaralizschwabribeiro/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;<a href="mailto:schwabdev21@gmail.com"><img src="https://img.shields.io/badge/Contact%20Me-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/tamaralizschwabribeiro/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHRleHQgeD0iMiIgeT0iMjAiIGZpbGw9IndoaXRlIiBmb250LXNpemU9IjI0IiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1mYW1pbHk9IkFyaWFsIj5pbjwvdGV4dD48L3N2Zz4=" alt="LinkedIn"/></a>&nbsp;<a href="mailto:schwabdev21@gmail.com"><img src="https://img.shields.io/badge/Contact%20Me-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
